@@ -1,0 +1,12 @@
+## Module 10: The Future of Application Development with AI — "Future of My Application" Plan
+
+Looking five years ahead, my **Student Grade Tracker** C++ application will evolve from a single-user local command-line tool into an intelligent, real-time academic planning assistant. While AI will take over repetitive data entry and predictive number-crunching, human developers will remain essential for core architecture, data privacy, and system reliability.
+
+### Three Tasks AI Could Help Automate
+1. **Automated Syllabus Parsing & Assignment Ingestion:** Instead of requiring students to manually type in every assignment name, category weight, and point total, an integrated AI module could scan a course syllabus PDF or LMS export and automatically populate the `GradeTracker` database with accurate deadlines and grading rubrics.
+2. **"What-If" Grade Forecasting & Study Prioritization:** Building on the current percentage engine, AI could analyze historical grade trends across multiple courses and automatically simulate future scenarios—alerting the student when a quiz drop threatens a target letter grade and recommending which upcoming assignments carry the highest point impact.
+3. **Automated Test Suite Generation & Edge-Case Fuzzing:** During ongoing development, AI coding agents can automatically generate unit tests and malformed input streams to continuously stress-test input validation loops, file I/O parsers, and binary search boundaries whenever new C++ features are added.
+
+### Two Tasks Where Human Developers Should Remain Responsible
+1. **System Architecture, Memory Safety & Core Logic Integrity:** Human developers must remain in control of the core C++ class design, data structures, and deterministic grade calculation formulas. A single hallucinated rounding error or memory leak in grade computation directly impacts a student's academic standing, so human review and strict deterministic code are non-negotiable.
+2. **Student Data Privacy & Security Governance:** Academic records and grades are sensitive personal data (protected under standards like FERPA). Human engineers must design and audit the encryption, local-first storage boundaries, and access controls—ensuring student data is never leaked to third-party cloud models without explicit consent.
